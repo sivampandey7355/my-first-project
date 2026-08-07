@@ -1,2 +1,2 @@
-# my-first-project
-This repository is for python practice
+
+#This repository is for python practice
